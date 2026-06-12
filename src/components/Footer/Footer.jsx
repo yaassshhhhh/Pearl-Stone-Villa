@@ -43,8 +43,8 @@ const Footer = () => {
       </div>
       
       <div className="footer-bottom">
-        <span>© 2024 Waterfront Villa. All Rights Reserved.</span>
-        <span>Designed with ♥ by <a href="https://instagram.com/studio.barkat" target="_blank" rel="noreferrer">Studio Barkat</a></span>
+        <span>© 2026 Waterfront Villa. All Rights Reserved.</span>
+        <span>Designed by Yash Mahajan</span>
       </div>
     </footer>
   );
