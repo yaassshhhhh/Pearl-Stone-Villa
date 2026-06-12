@@ -1,0 +1,38 @@
+#preloader {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #0D1117;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.preloader-logo {
+  font-family: var(--font-accent);
+  color: var(--color-gold);
+  font-size: 24px;
+  letter-spacing: 0.3em;
+  margin-bottom: 20px;
+}
+.preloader-line-container {
+  width: 200px;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  position: relative;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.preloader-line {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 0;
+  background: var(--color-gold);
+}
+.preloader-subtitle {
+  font-family: var(--font-body);
+  color: var(--color-muted);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}

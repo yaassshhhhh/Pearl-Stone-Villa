@@ -1,0 +1,224 @@
+.testimonials-section {
+  background: #0D1117;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 150px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 5vw));
+  margin-bottom: -5vw;
+}
+
+.section-label {
+  color: var(--color-gold, #D4AF37);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  display: block;
+  text-align: center;
+  font-weight: 500;
+}
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 10;
+}
+
+.testimonials-header h2 {
+  font-size: 42px;
+  color: #fff;
+  font-family: var(--font-heading, serif);
+  margin-top: 0;
+  font-weight: 300;
+}
+
+/* Container & Grid */
+.reviews-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch; /* Important for Bento layout so rows match heights */
+}
+
+/* Bento Layout Sizing */
+.g-review-card:nth-child(1) {
+  grid-column: span 2;
+}
+.g-review-card:nth-child(2) {
+  grid-column: span 1;
+}
+.g-review-card:nth-child(3) {
+  grid-column: span 1;
+}
+.g-review-card:nth-child(4) {
+  grid-column: span 2;
+}
+
+/* Google Review Card - Sleek and Professional */
+.g-review-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px; /* Slightly rounder for Bento style */
+  padding: 32px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  height: 100%; /* Ensure content stretches to fill Bento box */
+}
+
+.g-review-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  border-color: rgba(212, 175, 55, 0.4);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3), 0 0 20px rgba(212, 175, 55, 0.05);
+}
+
+/* Header: Avatar, Name, Time, Logo */
+.g-review-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.g-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.g-reviewer-info {
+  flex: 1;
+}
+
+.g-name {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body, sans-serif);
+  letter-spacing: 0.5px;
+}
+
+.g-time {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+  font-family: var(--font-body, sans-serif);
+}
+
+.g-icon-wrapper {
+  margin-top: 4px;
+}
+
+/* Rating */
+.g-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.google-stars {
+  display: flex;
+  gap: 2px;
+  font-size: 16px;
+}
+
+.star-filled {
+  color: #FBBC05;
+}
+
+.star-empty {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.g-type {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-family: var(--font-body, sans-serif);
+}
+
+/* Content */
+.g-review-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  font-family: var(--font-body, sans-serif);
+  flex-grow: 1; /* Pushes details to the bottom if there is empty space */
+}
+
+/* Details & Highlights */
+.g-review-details {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--font-body, sans-serif);
+}
+
+.g-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.g-detail-label {
+  font-weight: 600;
+  color: #ccc;
+}
+
+.g-detail-value {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .reviews-grid {
+    grid-template-columns: 1fr; /* Stack vertically on small screens */
+    max-width: 600px;
+  }
+  .g-review-card:nth-child(n) {
+    grid-column: span 1; /* Reset spans for mobile */
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials-section {
+    padding: 80px 0;
+  }
+  .testimonials-header h2 {
+    font-size: 32px;
+  }
+  .g-review-card {
+    padding: 24px;
+  }
+}
