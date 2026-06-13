@@ -1,6 +1,6 @@
 .booking-section {
   padding: 140px 0 190px 0;
-  background: linear-gradient(rgba(13,17,23,0.7), rgba(13,17,23,0.7)), #131B25;
+  background: transparent;
   background-size: cover;
   background-position: center;
   position: relative;
@@ -19,9 +19,9 @@
 .fc-2 { width: 800px; height: 800px; bottom: -300px; right: -300px; animation: rotate 80s linear infinite reverse; }
 @keyframes rotate { 100% { transform: rotate(360deg); } }
 
-.booking-content { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; }
-.b-headline { font-size: 68px; margin-bottom: 24px; }
-.b-sub { margin: 0 auto 20px; font-size: 18px; }
+.booking-content { position: relative; z-index: 2; max-width: 800px; margin: 0 auto; padding: 0 20px; text-align: center; }
+.b-headline { font-size: clamp(32px, 7vw, 68px); margin-bottom: 24px; }
+.b-sub { margin: 0 auto 20px; font-size: clamp(15px, 2.5vw, 18px); }
 .b-price { font-family: var(--font-body); font-size: 14px; color: var(--color-gold); font-style: italic; margin-bottom: 40px; }
 
 .b-buttons { display: flex; gap: 20px; justify-content: center; margin-bottom: 30px; }
@@ -37,6 +37,14 @@
 .b-managed { font-size: 12px; color: var(--color-muted); }
 
 @media (max-width: 767px) {
-  .b-headline { font-size: 42px; }
-  .b-buttons { flex-direction: column; }
+  .booking-section {
+    padding: 80px 0 120px 0;
+  }
+  .booking-content {
+    padding: 0 16px;
+  }
+  .b-headline { font-size: clamp(30px, 9vw, 42px); }
+  .b-sub { font-size: 15px; }
+  .b-buttons { flex-direction: column; align-items: stretch; }
+  .btn-wa { justify-content: center; }
 }

@@ -316,22 +316,28 @@
 
 @media (max-width: 768px) {
   .reels-section {
-    padding: 80px 0;
+    padding: 70px 0 100px 0;
   }
   
   .reel-card {
-    width: 240px;
-    height: 426px;
+    width: 200px;
+    height: 356px;
   }
   
   .reels-track {
-    gap: 15px;
-    padding-left: 7.5px;
-    padding-right: 7.5px;
+    gap: 12px;
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  .reels-header {
+    padding: 0 16px;
+    margin-bottom: 40px;
   }
 
   .reel-modal-content {
     height: 90vh;
-    border-radius: 0;
+    width: 95%;
+    border-radius: 16px;
   }
 }

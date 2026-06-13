@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './Intro.css';
-import villaImage from '../../assets/hero-bg.png';
+import villaImage from '../../assets/hero-new.jpg';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -77,9 +77,9 @@ const Intro = () => {
         <div className="intro-grid">
           <div className="intro-image-container">
             <div className="intro-image-wrapper">
-              <img src={villaImage} alt="Waterfront Villa" className="intro-image" />
+              <img src={villaImage} alt="Pearl Stone Villa" className="intro-image" />
               <div className="image-overlay"></div>
-              <div className="image-label">THE HOUSE, AFTER SUNDOWN</div>
+              <div className="image-label">THE HOUSE, BY DAY</div>
             </div>
           </div>
 
@@ -90,12 +90,12 @@ const Intro = () => {
             </div>
             
             <h2 className="intro-title" id="intro-title" style={{fontSize: '36px'}}>
-              Nestled on the shores of Pawna Lake, Waterfront Villa is more than a destination — <span className="italic-text" style={{display: 'block', marginTop: '10px'}}>it is a feeling.</span>
+              Nestled in the serene landscapes of Nashik, Pearl Stone Villa is more than a destination — <span className="italic-text" style={{display: 'block', marginTop: '10px'}}>it is a feeling.</span>
             </h2>
             
             <div className="intro-desc">
               <p>
-                Wake up to still waters, golden sunsets, and absolute privacy.
+                Wake up to misty mornings, lush green valleys, and absolute privacy.
               </p>
             </div>
 
@@ -112,7 +112,7 @@ const Intro = () => {
               <div className="stat-divider-intro"></div>
               <div className="stat-item-intro">
                 <span className="stat-number-intro">∞</span>
-                <span className="stat-label-intro">Lakeside Views</span>
+                <span className="stat-label-intro">Scenic Views</span>
               </div>
             </div>
           </div>
@@ -123,32 +123,32 @@ const Intro = () => {
           <div className="feature-item">
             <div className="feature-line"></div>
             <h3 className="feature-title">Private pool</h3>
-            <p className="feature-desc">A pool to yourselves — lit up after dark, yours all night.</p>
+            <p className="feature-desc">A pristine pool to yourselves — perfect for a sunny Nashik afternoon or lit up after dark.</p>
           </div>
           <div className="feature-item">
             <div className="feature-line"></div>
-            <h3 className="feature-title">2 - 6 BHK villas</h3>
-            <p className="feature-desc">From a couple's hideaway to a full family or friends takeover.</p>
+            <h3 className="feature-title">Spacious 4 BHK</h3>
+            <p className="feature-desc">Elegantly designed rooms, perfect for a couple's hideaway or a full family retreat.</p>
           </div>
           <div className="feature-item">
             <div className="feature-line"></div>
-            <h3 className="feature-title">Valley views</h3>
-            <p className="feature-desc">Floor-to-ceiling glass framing the Sahyadri hills.</p>
+            <h3 className="feature-title">Valley & Vineyard Views</h3>
+            <p className="feature-desc">Floor-to-ceiling glass framing the rolling hills and lush landscapes of Nashik.</p>
           </div>
           <div className="feature-item">
             <div className="feature-line"></div>
             <h3 className="feature-title">Bonfire & BBQ</h3>
-            <p className="feature-desc">Evenings around the fire, grill on request.</p>
+            <p className="feature-desc">Chilly Nashik evenings spent around the fire, with a custom grill on request.</p>
           </div>
           <div className="feature-item">
             <div className="feature-line"></div>
-            <h3 className="feature-title">Caretaker on-site</h3>
-            <p className="feature-desc">A host to settle you in and sort the small stuff.</p>
+            <h3 className="feature-title">Dedicated Caretaker</h3>
+            <p className="feature-desc">A warm, local host to settle you in and prepare delicious home-style meals.</p>
           </div>
           <div className="feature-item">
             <div className="feature-line"></div>
-            <h3 className="feature-title">Parking & easy reach</h3>
-            <p className="feature-desc">Self-drive friendly, minutes off the expressway.</p>
+            <h3 className="feature-title">Seamless Access</h3>
+            <p className="feature-desc">Self-drive friendly, just minutes off the Mumbai-Nashik highway.</p>
           </div>
         </div>
 

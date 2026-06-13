@@ -6,12 +6,12 @@ import './Gallery.css';
 gsap.registerPlugin(ScrollTrigger);
 
 const galleryData = [
-  { src: '/gallery/img1.jpeg', title: 'The Infinity Pool' },
-  { src: '/gallery/img2.jpeg', title: 'Lakeside Bliss' },
-  { src: '/gallery/img3.jpeg', title: 'Modern Architecture' },
-  { src: '/gallery/img4.jpeg', title: 'Sunset Views' },
-  { src: '/gallery/img5.jpeg', title: 'Elegant Interiors' },
-  { src: '/gallery/img6.jpeg', title: 'Twilight Evenings' },
+  { src: '/gallery/pearl1.jpeg', title: 'The Infinity Pool' },
+  { src: '/gallery/pearl2.jpeg', title: 'Lakeside Bliss' },
+  { src: '/gallery/pearl3.jpeg', title: 'Modern Architecture' },
+  { src: '/gallery/pearl4.jpeg', title: 'Sunset Views' },
+  { src: '/gallery/pearl5.jpeg', title: 'Elegant Interiors' },
+  { src: '/gallery/pearl6.jpeg', title: 'Twilight Evenings' },
 ];
 
 const Gallery = () => {

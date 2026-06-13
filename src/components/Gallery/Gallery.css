@@ -99,23 +99,42 @@
 
 @media (max-width: 1024px) {
   .gallery-accordion-container {
-    height: 500px;
+    height: 480px;
+    padding: 0 24px;
   }
 }
 
 @media (max-width: 768px) {
+  .gallery-section {
+    padding: 80px 0 120px 0;
+  }
   .gallery-accordion-container {
     flex-direction: column;
-    height: 1200px; /* Taller on mobile for vertical stack */
+    height: auto;
+    padding: 0 16px;
+    gap: 10px;
+  }
+  .gallery-accordion-card {
+    flex: none;
+    height: 200px;
+    border-radius: 12px;
   }
   .gallery-accordion-card:hover {
-    flex: 2; /* Less aggressive expansion on vertical layout */
+    flex: none;
+    height: 300px;
   }
   .accordion-card-overlay {
-    opacity: 1; /* Always show titles on mobile */
+    opacity: 1;
     background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 80%);
   }
   .accordion-card-content {
     transform: translateY(0);
+  }
+  .accordion-title {
+    font-size: 22px;
+    white-space: normal;
+  }
+  .gallery-header {
+    padding: 0 16px;
   }
 }

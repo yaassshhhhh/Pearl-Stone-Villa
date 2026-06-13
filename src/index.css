@@ -38,6 +38,13 @@ body {
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: pan-y;
+}
+
+.content-wrapper {
+  position: relative;
+  z-index: 1;
 }
 
 ::selection {
@@ -106,7 +113,7 @@ a { text-decoration: none; color: inherit; }
 .section-headline {
   font-family: var(--font-heading);
   color: var(--color-ivory);
-  font-size: 58px;
+  font-size: clamp(32px, 6vw, 58px);
   line-height: 1.15;
   font-weight: 400;
 }
@@ -136,8 +143,14 @@ a { text-decoration: none; color: inherit; }
   position: relative;
 }
 
+@media (max-width: 1024px) {
+  .section { padding: 100px 30px; }
+}
+
 @media (max-width: 767px) {
-  .section { padding: 80px 20px; }
+  .section { padding: 70px 16px; }
+  .section-headline { font-size: clamp(28px, 8vw, 42px); }
+  .section-body { font-size: 15px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

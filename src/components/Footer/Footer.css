@@ -1,7 +1,7 @@
 footer {
-  background: #060C11;
+  background: transparent;
   border-top: 0.5px solid rgba(201,169,110,0.3);
-  padding: 120px 40px 30px;
+  padding: 80px 40px 30px;
 }
 .footer-grid {
   display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px;
@@ -10,13 +10,31 @@ footer {
 .footer-brand .f-logo { font-family: var(--font-accent); color: var(--color-gold); font-size: 18px; letter-spacing: 0.2em; display: block; margin-bottom: 5px; }
 .footer-brand .f-sub { font-family: var(--font-heading); color: var(--color-muted); font-style: italic; font-size: 15px; margin-bottom: 24px; display: block; }
 .social-icons { display: flex; gap: 15px; }
-.social-icons svg { width: 20px; fill: var(--color-gold); transition: transform 0.3s ease; }
+.social-icons svg { width: 20px; transition: transform 0.3s ease; }
 .social-icons a:hover svg { transform: scale(1.2); }
 
 .f-title { font-family: var(--font-accent); color: var(--color-gold); font-size: 11px; letter-spacing: 0.2em; margin-bottom: 24px; }
-.f-links { display: flex; flex-direction: column; gap: 12px; }
-.f-links a, .f-links span { font-family: var(--font-body); color: var(--color-muted); font-size: 13px; transition: color 0.3s ease; }
-.f-links a:hover { color: var(--color-gold); }
+.f-links { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.f-links a, .f-links span { font-family: var(--font-body); color: var(--color-muted); font-size: 13px; transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.f-links a { position: relative; }
+.f-links a::before {
+  content: '✦';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) scale(0) rotate(0deg);
+  color: var(--color-gold);
+  font-size: 10px;
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  pointer-events: none;
+}
+.f-links a:hover { color: var(--color-gold); letter-spacing: 0.05em; }
+.f-links a:hover::before {
+  transform: translateX(-50%) scale(1) rotate(90deg);
+  opacity: 1;
+  top: -8px;
+}
 
 .footer-bottom {
   max-width: 1280px; margin: 0 auto;
@@ -28,7 +46,13 @@ footer {
 .footer-bottom a { color: inherit; transition: color 0.3s ease; }
 .footer-bottom a:hover { color: var(--color-gold); }
 
+@media (max-width: 1024px) {
+  footer { padding: 60px 24px 24px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+
 @media (max-width: 767px) {
-  .footer-grid { grid-template-columns: 1fr; gap: 40px; }
-  .footer-bottom { flex-direction: column; gap: 15px; text-align: center; }
+  footer { padding: 50px 16px 24px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; margin-bottom: 50px; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
 }

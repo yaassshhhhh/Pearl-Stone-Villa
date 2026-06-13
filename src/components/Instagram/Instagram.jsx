@@ -19,16 +19,16 @@ const Instagram = () => {
     <section className="insta-section">
       <div style={{paddingTop: '100px'}}>
         <span className="section-label">Follow Our Story</span>
-        <p className="section-body" style={{margin: '0 auto'}}>@waterfront.villa on Instagram</p>
+        <p className="section-body" style={{margin: '0 auto'}}>@pearlstonevilla on Instagram</p>
       </div>
       
       <div className="insta-grid">
         {items.map((_, i) => (
-          <a key={i} href="https://instagram.com/waterfront.villa" target="_blank" rel="noreferrer" className="insta-item">
+          <a key={i} href="https://www.instagram.com/pearlstonevilla" target="_blank" rel="noreferrer" className="insta-item">
             <span className="placeholder-tag">📷</span>
             <div className="insta-overlay">
               <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/></svg>
-              <span>Follow @waterfront.villa</span>
+              <span>Follow @pearlstonevilla</span>
             </div>
           </a>
         ))}

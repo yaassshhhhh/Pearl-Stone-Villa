@@ -44,7 +44,7 @@ const Features = () => {
     <section className="section features-section">
       <div className="features-bg-pattern"></div>
       <div className="features-header">
-        <span className="section-label">Why Waterfront</span>
+        <span className="section-label">Why Pearl Stone Villa</span>
       </div>
       
       <div className="features-grid">
@@ -52,7 +52,7 @@ const Features = () => {
         <div className="glass-card feature-card" ref={setCardRef}>
           <svg className="feature-icon" viewBox="0 0 24 24"><path d="M2 12C2 12 5 8 12 8C19 8 22 12 22 12" /><path d="M2 16C2 16 5 12 12 12C19 12 22 16 22 16" /><path d="M2 20C2 20 5 16 12 16C19 16 22 20 22 20" /></svg>
           <h3 className="feature-title">Infinity Edge Pool</h3>
-          <p className="feature-desc">Merge seamlessly with Pawna Lake as the pool disappears into the horizon.</p>
+          <p className="feature-desc">Merge seamlessly with nature as the pool disappears into the horizon.</p>
         </div>
         {/* Card 2 */}
         <div className="glass-card feature-card" ref={setCardRef}>

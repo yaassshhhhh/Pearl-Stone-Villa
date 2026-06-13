@@ -7,7 +7,6 @@ const reelsData = [
   '/reels/reel3.mp4',
   '/reels/reel4.mp4',
   '/reels/reel5.mp4',
-  '/reels/reel6.mp4',
 ];
 
 const ReelCard = ({ src, isInView, onExpand }) => {

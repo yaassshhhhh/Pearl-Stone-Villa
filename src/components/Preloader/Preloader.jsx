@@ -30,11 +30,11 @@ const Preloader = ({ onComplete }) => {
 
   return (
     <div id="preloader" ref={preloaderRef}>
-      <div className="preloader-logo" ref={logoRef} style={{ opacity: 0 }}>WATERFRONT</div>
+      <div className="preloader-logo" ref={logoRef} style={{ opacity: 0 }}>PEARL STONE</div>
       <div className="preloader-line-container">
         <div className="preloader-line" ref={lineRef}></div>
       </div>
-      <div className="preloader-subtitle" ref={subRef} style={{ opacity: 0 }}>Lonavala · Pawna Lake</div>
+      <div className="preloader-subtitle" ref={subRef} style={{ opacity: 0 }}>Nashik · Maharashtra</div>
     </div>
   );
 };

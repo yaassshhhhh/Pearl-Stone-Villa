@@ -34,3 +34,16 @@
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
+
+@media (max-width: 767px) {
+  .marquee-item {
+    font-size: 18px;
+  }
+  .marquee-dot {
+    margin: 0 24px;
+    font-size: 14px;
+  }
+  .marquee-section {
+    padding: 20px 0;
+  }
+}

@@ -28,6 +28,7 @@
 .insta-overlay span { font-size: 12px; font-family: var(--font-body); color: var(--color-ivory); letter-spacing: 0.1em; }
 
 @media (max-width: 767px) {
-  .insta-grid { flex-wrap: wrap; }
-  .insta-item { flex: 0 0 calc(50% - 5px); }
+  .insta-section { padding: 60px 16px; }
+  .insta-grid { flex-wrap: wrap; gap: 6px; margin-top: 40px; }
+  .insta-item { flex: 0 0 calc(50% - 3px); }
 }

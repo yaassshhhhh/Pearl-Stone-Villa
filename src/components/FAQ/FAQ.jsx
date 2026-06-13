@@ -1,4 +1,6 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './FAQ.css';
 
 const FAQItem = ({ question, answer }) => {
@@ -28,7 +30,29 @@ const FAQItem = ({ question, answer }) => {
   );
 };
 
+gsap.registerPlugin(ScrollTrigger);
+
 const FAQ = () => {
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.from('.faq-item', {
+        y: 30,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.1,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: 'top 80%',
+        }
+      });
+    }, sectionRef);
+
+    return () => ctx.revert();
+  }, []);
+
   const faqs = [
     {
       question: "What is the check-in and check-out time?",
@@ -51,8 +75,8 @@ const FAQ = () => {
       answer: "The infinity pool is at natural temperature. Heating can be arranged on request (additional charges may apply)."
     },
     {
-      question: "How far is the villa from Lonavala market?",
-      answer: "The villa is approximately 20-25 minutes from Lonavala market."
+      question: "How far is the villa from Nashik market?",
+      answer: "The villa is approximately 20-25 minutes from Nashik market."
     },
     {
       question: "Is parking available?",
@@ -68,12 +92,36 @@ const FAQ = () => {
     },
     {
       question: "How do we book?",
-      answer: "Call or WhatsApp us at +91 8007002000 or DM us on Instagram @waterfront.villa."
+      answer: "Call or WhatsApp us at +91 99700 01554 or DM us on Instagram @pearlstonevilla."
+    },
+    {
+      question: "Are pets allowed at the villa?",
+      answer: "Yes, we welcome well-behaved pets! Please inform us in advance."
+    },
+    {
+      question: "Is Wi-Fi available?",
+      answer: "Yes, we provide complimentary high-speed Wi-Fi access for all our guests."
+    },
+    {
+      question: "Is there a power backup?",
+      answer: "Yes, the villa is equipped with a power backup system to ensure an uninterrupted stay."
+    },
+    {
+      question: "Do you provide toiletries and towels?",
+      answer: "Yes, fresh towels, basic toiletries, and clean bed linens are provided for your convenience."
+    },
+    {
+      question: "Are there caretakers available on the property?",
+      answer: "Yes, our on-site caretakers are available to assist you with basic needs."
+    },
+    {
+      question: "Is smoking or drinking allowed?",
+      answer: "Responsible drinking is permitted. However, smoking is strictly restricted to designated outdoor areas."
     }
   ];
 
   return (
-    <section className="faq-section" id="faq">
+    <section className="faq-section" id="faq" ref={sectionRef}>
       <div style={{textAlign: 'center'}}>
         <span className="section-label">Frequently Asked</span>
       </div>

@@ -8,47 +8,45 @@ gsap.registerPlugin(ScrollTrigger);
 const reviewsData = [
   {
     id: 1,
-    name: "Parinaay Shah",
+    name: "Khyati Diyora",
     rating: 5,
-    time: "a month ago on Google",
-    type: "Holiday | Family",
-    text: "I recently stayed at this villa and had an amazing experience. The lake view is absolutely stunning and adds a peaceful charm to the entire stay. The infinity pool is definitely a highlight perfect for relaxing while enjoying the scenic surroundings. The villa is well-equipped with games and entertainment options, making it ideal for groups and families. The food was excellent, with great taste and quality, which made the stay even more enjoyable. Overall, it's a perfect place for a relaxing getaway with a mix of luxury and comfort. Highly recommended",
-    avatar: "P",
-    avatarBg: "#E37400",
-    details: "Rooms 5.0 • Service 5.0 • Location 5.0",
-    highlights: "Great view • Great value"
+    time: "2 weeks ago on Google",
+    type: "",
+    text: "Amazing stay experience at the villa! The hospitality was truly outstanding and the staff made us feel very comfortable throughout our stay. The food was fresh, homely, and honestly one of the best parts of the trip. Beautiful view, super clean rooms, and everything was perfectly managed on time. Highly recommended!",
+    avatar: "K",
+    avatarBg: "#AB47BC",
+    images: ['/gallery/pearl1.jpeg', '/gallery/pearl2.jpeg', '/gallery/pearl3.jpeg', '/gallery/pearl4.jpeg']
   },
   {
     id: 2,
-    name: "Urvi Goradia",
+    name: "jagruti shelar",
     rating: 5,
-    time: "5 months ago on Google",
-    type: "Holiday | Family",
-    text: "One of the best views in lonavla. Neat and clean place.. the staff( neelam and kailash) was smiling and always helpful.. the play area for kids was great.. we had a great family weekend there. We'll surely go back soon.",
-    avatar: "U",
-    avatarBg: "#D81B60",
-    details: "Rooms 5.0 • Service 5.0 • Location 5.0",
-    highlights: "Great view • Quiet • Child-friendly • Great value"
+    time: "4 months ago on Google",
+    type: "",
+    text: "Had a lovely stay at Pearl Villa. The villa was clean, well maintained, highlight was the water view framed by coconut trees gives insane Goa vibes. Calm, scenic, and perfect for relaxing. The peaceful atmosphere and helpful staff made the experience even better. food quality is excellent. Highly recommended!",
+    avatar: "j",
+    avatarBg: "#1E88E5",
+    images: ['/gallery/pearl5.jpeg', '/gallery/pearl6.jpeg', '/gallery/pearl1.jpeg', '/gallery/pearl2.jpeg']
   },
   {
     id: 3,
-    name: "Vishal Lulla",
+    name: "Sanjana Shelar",
     rating: 5,
-    time: "5 months ago on Google",
+    time: "4 months ago on Google",
     type: "",
-    text: "It was a very nice villa, their service was good, their food was good, every corner of the villa was beautiful, we shot a lot of pictures and videos there, the gaming zone was very nice, everything was so beautiful 😍❤️",
-    avatar: "V",
-    avatarBg: "#1E88E5",
+    text: "An absolutely stunning stay. The waterfront view from the balcony was breathtaking, and the villa was immaculate on arrival. The staff were incredibly warm and attentive throughout our stay. We especially enjoyed the pool and the calm, peaceful atmosphere. A truly memorable experience—highly recommended.",
+    avatar: "S",
+    avatarBg: "#039BE5",
   },
   {
     id: 4,
-    name: "Sagar Shah",
-    rating: 4,
-    time: "10 months ago on Google",
+    name: "sachin shelar",
+    rating: 5,
+    time: "4 months ago on Google",
     type: "",
-    text: "Great weekend place, clean air and environment. Isolated villa, nothing available nearby. Good network and WiFi connectivity. Care takers are helpful.",
-    avatar: "S",
-    avatarBg: "#00897B",
+    text: "Pearlstone Villa truly lives up to its name. Nestled by the water and surrounded by lush greenery with mountains as a stunning backdrop, the setting is absolutely breathtaking. The expansive open spaces and beautifully designed five-bedroom layout offer a perfect balance of luxury, comfort, and privacy. The delicious food and extremely courteous staff further enhanced the experience. Being away from the city adds to the charm, creating a peaceful retreat that feels rejuvenating, elegant, and genuinely special. A truly premium experience that leaves a lasting impression.",
+    avatar: "s",
+    avatarBg: "#00796B",
   }
 ];
 
@@ -92,6 +90,14 @@ const ReviewCard = ({ review }) => (
     </div>
     
     <p className="g-review-text">"{review.text}"</p>
+    
+    {review.images && review.images.length > 0 && (
+      <div className="g-review-images">
+        {review.images.map((img, idx) => (
+          <img key={idx} src={img} alt={`Review photo ${idx + 1}`} className="g-review-image" />
+        ))}
+      </div>
+    )}
     
     {(review.details || review.highlights) && (
       <div className="g-review-details">

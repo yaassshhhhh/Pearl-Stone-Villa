@@ -60,4 +60,6 @@
 
 @media (max-width: 767px) {
   .features-grid { grid-template-columns: 1fr; }
+  .feature-card { padding: 24px 16px; }
+  .features-header { margin-bottom: 40px; }
 }

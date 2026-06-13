@@ -102,7 +102,7 @@
 
 .fu-title {
   font-family: var(--font-heading, serif);
-  font-size: 48px;
+  font-size: clamp(32px, 5vw, 48px);
   margin: 0 0 50px 0;
   font-weight: 300;
   line-height: 1.1;
@@ -279,22 +279,40 @@
 @media (max-width: 1024px) {
   .fu-grid {
     grid-template-columns: 1fr;
-    gap: 70px;
+    gap: 50px;
   }
   .fu-image-wrapper {
     height: 500px;
     transform: none;
   }
+  .find-us-container {
+    padding: 0 24px;
+  }
 }
 
 @media (max-width: 768px) {
   .find-us-section {
-    padding: 100px 0;
+    padding: 80px 0 100px 0;
+  }
+  .find-us-container {
+    padding: 0 16px;
   }
   .fu-title {
-    font-size: 38px;
+    font-size: clamp(28px, 8vw, 38px);
+    margin-bottom: 30px;
   }
   .fu-image-wrapper {
-    height: 400px;
+    height: 280px;
+    transform: none;
+  }
+  .fu-details {
+    gap: 24px;
+  }
+  .fu-content-wrapper {
+    padding-right: 0;
+  }
+  .fu-map-btn-modern {
+    width: 100%;
+    justify-content: space-between;
   }
 }
